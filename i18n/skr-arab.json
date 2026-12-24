@@ -1,10 +1,28 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-socialwikipage-desc": "BlueSpiceSocial کیتے WikiPage ہستی تے سہولت",
+	"bs-socialwikipage-type": "وکی صفحہ",
+	"bs-socialwikipage-entitywikipage-header-create": "نواں منسلک علاقہ بݨاؤ",
+	"bs-socialwikipage-nowikipageentity": "حالے کُئی منسلک علاقہ کائنی بݨایا ڳیا",
+	"bs-socialwikipage-noattachmentsadded": "حالے کُئی منسلک کائنی رلایا ڳیا",
+	"bs-socialwikipage-stashtype": "منسلکات",
+	"bs-socialwikipage-entitystash-header": "[[User:$1|$2]] منسلک کیتا",
+	"bs-socialwikipage-entitystash-header-create": "نواں منسلک",
+	"bs-socialwikipage-special-stash-heading": "منسلکات",
+	"bs-socialwikipage-aftercontent-heading": "منسلکات",
 	"wikipagestash": "نتھیاں",
+	"bs-socialwikipage-var-wikipageid": "سونپیا ڳیا صفحہ",
+	"bs-socialwikipage-stash-insertfiledialog-title": "فائل رلاؤ",
 	"bs-socialwikipage-stash-insertfiledialog-btn-save-label": "شامل کرو",
-	"bs-socialwikipage-stash-editor-attachedfile-add": "شامل کرو"
+	"bs-socialwikipage-stash-editor-attachedfiles": "منسلک فائلاں",
+	"bs-socialwikipage-stash-editor-attachedfile-delete": "مٹاؤ",
+	"bs-socialwikipage-stash-editor-attachedfile-add": "شامل کرو",
+	"apihelp-bs-socialstash-tasks-summary": "ہستیاں دے لنک تھئے صفحے سودھݨ کیتے کم ݙیندی ہے",
+	"action-social-stash": "منسلک بݨاؤ تے سودھو",
+	"right-social-stash": "منسلکہ فائلاں بݨاوو تے ترمیم کرو"
 }
